@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Vaccination Reminder</title>
+</head>
+
+<body style="font-family: Arial, sans-serif; background-color: #f4f6f8; padding: 20px;">
+
+    <div style="max-width: 600px; margin: auto; background: white; padding: 25px; border-radius: 10px;">
+
+        <h2 style="text-align: center; color: #2c3e50;">
+            🏥 XYZ Hospital
+        </h2>
+
+        <h3 style="text-align: center; color: #e74c3c;">
+            ⚠️ Vaccination Reminder
+        </h3>
+
+        <hr>
+
+        <p>Dear Parent,</p>
+
+        <p>This is a reminder for your child's upcoming vaccination scheduled as below:</p>
+
+        <table style="width: 100%; border-collapse: collapse; margin-top: 15px;">
+            <tr>
+                <td style="padding: 8px; font-weight: bold;">Child Name:</td>
+                <td>{{childName}}</td>
+            </tr>
+
+            <tr>
+                <td style="padding: 8px; font-weight: bold;">Vaccine:</td>
+                <td>{{vaccineName}}</td>
+            </tr>
+
+            <tr>
+                <td style="padding: 8px; font-weight: bold;">Scheduled Date:</td>
+                <td>{{date}}</td>
+            </tr>
+
+            <tr>
+                <td style="padding: 8px; font-weight: bold;">Age (Months):</td>
+                <td>{{age}}</td>
+            </tr>
+        </table>
+
+        <br>
+
+        <p style="color: #e67e22;">
+            ⚠️ Please ensure the child visits the hospital on time.
+        </p>
+
+        <p>Thank you,<br>
+        <b>XYZ Hospital Team</b></p>
+
+        <hr>
+
+        <p style="font-size: 12px; text-align: center; color: gray;">
+            This is an automated message. Please do not reply.
+        </p>
+
+    </div>
+
+</body>
+</html>
